@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="code"></h1>
+
+    <button onclick="hello(50, 78)">Multiply</button>
+    <h1">50x78=<h1 id="java"></h1></h1>
+
+   
+
+
+    
+    <script>
+
+        function multiplication(x, y){
+            var result = x * y
+            return result
+            }
+
+        var calculate = multiplication(20, 40)
+        document.getElementById("code").innerHTML = calculate
+
+         function hello(a, b){
+            var answer = a * b
+            document.getElementById("java").innerHTML = answer
+            console.log(answer)
+         }
+       
+    </script>
+    
+</body>
+</html>
